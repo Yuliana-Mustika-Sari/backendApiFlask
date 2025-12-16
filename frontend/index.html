@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>S-Box Tester Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1 class="title"></h1>S-BOX TESTING DASHBOARD</h1>
+    <div class="section">
+      <h2>Generate & Evaluate (128 Pair)</h2>
+      <label>K :</label>
+      <input id="input-k" type="number" value="128" min="1" max="1000" class="input-small">
+      <button id="btn-generate-eval">Generate & Evaluate</button>
+      <pre id="gen-eval-result"></pre>
+    </div>
+    <div class="section">
+      <h2>Generate 128 Affine Variants</h2>
+      <button id="btn-generate-affine">Generate Affine Variants</button>
+      <pre id="affine-result"></pre>
+    </div>
+    <div class="section">
+      <h2>Generate Random S-box</h2>
+      <button id="btn-generate-random">Generate Random</button>
+      <pre id="random-sbox"></pre>
+    </div>
+    <div class="section">
+      <h2>Evaluate S-box</h2>
+      <textarea id="sbox-input" placeholder="Masukkan S-box sebagai list, contoh: 0,1,2,3,..."></textarea>
+      <button id="btn-evaluate">Evaluate</button>
+      <pre id="evaluate-result"></pre>
+    </div>
+    <div class="section">
+      <h2>Input Ciphertext</h2>
+      <input id="ciphertext-input" placeholder="AABBCCDDEEFF" class="input-large">
+      <button id="btn-send-cipher">Kirim</button>
+      <pre id="ciphertext-result"></pre>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
